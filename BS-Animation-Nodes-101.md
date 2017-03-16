@@ -2,3 +2,4 @@
 
 Object Transform is a good starting node. You simply select an object to transform and start getting used to manipulate the Object in 3D view by using node and its parameters.
 
+Soon enough, you will want to understand _Loop_ concept in Animation Nodes.
