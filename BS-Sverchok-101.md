@@ -1,6 +1,6 @@
-**Sverchok** is an Add-On that gives you the power of nodes and procedurality from within Blender. You can do parametric modeling ala Grasshopper of Rhino, but also a lot more inside Sverchok.
+**Sverchok** is an Add-On that gives you the power of nodes and procedurality from within Blender. You can do parametric modeling ala Grasshopper of Rhino, but also a lot more using nodes just from inside Sverchok node-tree environment.
 
-Instead of having to manually repeat certain process, in Sverchok, you can combo and create a non destructive procedures to tackle all kind of problems in computer graphics. Sverchok is also very Pythonic that every nodes and concepts of Python can be easily applied when you are working in Sverchok. Any Python module that is compatible with Blender Python 3 can be imported if you will.
+Instead of having to manually repeat certain process, in Sverchok, you can combo and create a non destructive procedures to tackle all kind of problemss in computer graphics. Sverchok is also very Pythonic that every nodes and concepts of Python can be easily applied when you are working in Sverchok. Any Python module that is compatible with Blender Python 3 can be imported if you will.
 
 Just like Blender Compositing and Cycles Material, you will be using Sverchok inside Node-Tree environment. This means that all your knowledge of using Nodes is applicable in Sverchok. You will be creating nodes and noodles to connect nodes.
 
